@@ -4,6 +4,18 @@ Projectจัดทำขึ้นเพื่อช่วยเหลือด�
 #Product
           
           * Personas
+                    - Persona Staff
+                      • Key Needs and Behaviors
+                          • ใช้คอมพิวเตอร์เป็นประจำ
+                      • Pain Points
+                          • เนื่องจากเป็นโรงงานน้ำแข็ง เอกสารบางอย่างอาจเปียกได้ ทำให้เกิดความเสียหาย
+                          • อาจหลงลืมข้อมูล
+                    - Persona Admin
+                      • Key Needs and Behaviors
+                          • มีความเป็นระเบียบสูง
+                      • Pain Points
+                          • เมื่อต้องการที่จะเช็ค stock หรือ สรุปยอด ทำได้ยุ่งยาก
+                          • เมื่อต้องการเปลี่ยนแปลงข้อมูลสินค้า เช่น ราคา ต้องกระจายข้อมูลให้พนักงานทุกคนทราบ แต่ข้อมูลอาจไม่ทั่วถึงหรือผิดเพี้ยนไปจากเดิม
           * UI Flow : [UI Flow](https://drive.google.com/file/d/1uHpErzxo-gW12buNCSSDxx-Rsmu6gd5A/view?usp=sharing)
           * อธิบายการทดสอบ ใช้ unit testing
                     - ใช้ JUnit ในการทดสอบฟังก์ชันในโมเดลของโปรแกรม โดยเราได้ทำการทดสอบเช่น การ Throw exception หลังจากที่ใส่ข้อมูล usename หรือ password ในการเข้าสู่ระบบ                              
