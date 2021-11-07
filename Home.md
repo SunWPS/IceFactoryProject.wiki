@@ -10,7 +10,7 @@ Projectจัดทำขึ้นเพื่อช่วยเหลือด�
                       • Pain Points
                           • เนื่องจากเป็นโรงงานน้ำแข็ง เอกสารบางอย่างอาจเปียกได้ ทำให้เกิดความเสียหาย
                           • อาจหลงลืมข้อมูล
-                    - Persona Admin
+                    - Persona Owner
                       • Key Needs and Behaviors
                           • มีความเป็นระเบียบสูง
                       • Pain Points
