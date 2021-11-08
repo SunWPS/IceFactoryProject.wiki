@@ -26,5 +26,5 @@ Projectจัดทำขึ้นเพื่อช่วยเหลือด�
 
 #Process
           
-          * Jira url :
+          * Jira url : 
 
